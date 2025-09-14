@@ -74,6 +74,7 @@ center {
       height: 60px;
       background: #000;
       animation-name: rotate1;
+      border-radius: 4px;
       animation-duration:43200s;
       animation-iteration-count: infinite;
       animation-timing-function: linear;
@@ -95,6 +96,7 @@ center {
       height: 80px;
       background: #fffcfc;
        animation-name: rotate2;
+       border-radius: 4px;
       animation-duration: 3600s;
       animation-iteration-count: infinite;
       animation-timing-function: linear;
@@ -115,6 +117,7 @@ center {
       height: 90px;
       background: red;
       animation-name: rotate3;
+      border-radius: 4px;
       animation-duration: 60s;
       animation-iteration-count: infinite;
       animation-timing-function: linear;

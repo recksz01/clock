@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(blue,purple,rgb(165, 0, 115));
+}
+
+.circle{
+    width: 250px;
+    height: 250px;
+    background-color: transparent;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.number {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transform-origin: center;
+    font-size: 20px;
+    font-weight: bold;
+    top: 116;
+    color:white;  
+}
+
+.num12 { transform: rotate(0deg)   translateY(-110px) rotate(0deg); }
+.num1  { transform: rotate(30deg)  translateY(-110px) rotate(-30deg); }
+.num2  { transform: rotate(60deg)  translateY(-110px) rotate(-60deg); }
+.num3  { transform: rotate(90deg)  translateY(-110px) rotate(-90deg); }
+.num4  { transform: rotate(120deg) translateY(-110px) rotate(-120deg); }
+.num5  { transform: rotate(150deg) translateY(-110px) rotate(-150deg); }
+.num6  { transform: rotate(180deg) translateY(-110px) rotate(-180deg); }
+.num7  { transform: rotate(210deg) translateY(-110px) rotate(-210deg); }
+.num8  { transform: rotate(240deg) translateY(-110px) rotate(-240deg); }
+.num9  { transform: rotate(270deg) translateY(-110px) rotate(-270deg); }
+.num10 { transform: rotate(300deg) translateY(-110px) rotate(-300deg); }
+.num11 { transform: rotate(330deg) translateY(-110px) rotate(-330deg); }
+
+center {
+      width: 15px;
+      height: 15px;
+      background: black;
+      border-radius: 50%;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 10;
+    }
+
+    
+    .hand {
+      width: 4px;
+      height: 80px;
+      background: black;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform-origin: bottom center;
+      transform: translate(-50%, -100%) ;
+    }
+
+    .hour {
+      height: 60px;
+      background: #000;
+      animation-name: rotate1;
+      animation-duration:43200s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+      transform-origin: top;
+      transform: rotate(90deg);
+
+    }
+
+    @keyframes rotate1{
+        from{
+            transform: rotate(0);
+        }
+        to{
+            transform: rotate(1turn);
+        }
+    }
+
+    .minute {
+      height: 80px;
+      background: #fffcfc;
+       animation-name: rotate2;
+      animation-duration: 3600s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+      transform-origin: top;
+      transform: rotate(270deg);
+    }
+
+    @keyframes rotate2{
+         from{
+            transform: rotate(0);
+        }
+        to{
+            transform: rotate(1turn);
+        }
+    }
+
+    .second {
+      height: 90px;
+      background: red;
+      animation-name: rotate3;
+      animation-duration: 60s;
+      animation-iteration-count: infinite;
+      animation-timing-function: linear;
+      transform-origin: top;
+      transform: rotate(90deg);
+    }
+
+    @keyframes rotate3{
+         from{
+            transform: rotate(0);
+        }
+        to{
+            transform: rotate(1turn);
+        }
+    }
+
